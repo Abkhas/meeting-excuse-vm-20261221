@@ -2,8 +2,8 @@
 import os
 
 LINE = (
-    "Sorry, I joined the wrong meeting, stayed for the praise, "
-    "and left before the action items found me."
+    "Sorry, I remembered at 2:47, hoped nobody noticed for thirteen "
+    "minutes, and by then joining felt like confessing."
 )
 
 
