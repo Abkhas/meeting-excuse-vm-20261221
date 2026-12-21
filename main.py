@@ -2,8 +2,8 @@
 import os
 
 LINE = (
-    "Sorry, I remembered at 2:47 and spent thirteen minutes hoping "
-    "nobody had noticed, which became the whole hour."
+    "Sorry, I joined the wrong meeting, stayed for the praise, "
+    "and left before the action items found me."
 )
 
 
